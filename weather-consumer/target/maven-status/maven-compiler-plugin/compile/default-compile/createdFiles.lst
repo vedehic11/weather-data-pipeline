@@ -1,0 +1,5 @@
+com\example\consumer\controller\WeatherDataController.class
+com\example\consumer\ConsumerApplication.class
+com\example\consumer\entity\WeatherData.class
+com\example\consumer\KafkaConsumerService.class
+com\example\consumer\repository\WeatherDataRepository.class
